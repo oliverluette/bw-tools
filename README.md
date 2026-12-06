@@ -13,6 +13,7 @@ Separate repositories, not part of the abapGit installation below.
 | Project | What it does | Repository |
 | --- | --- | --- |
 | coBWeb | MCP server for modeling in SAP BW/4HANA: lets a language model search, read, write and activate BW objects, read data, monitor loads and run DTPs and process chains via the REST interface of the BW Modeling Tools. | [oliverluette/coBWeb-mcp](https://github.com/oliverluette/coBWeb-mcp) |
+| bw-auth-read-mcp | Read-only MCP server in ABAP (based on abap-ai/mcp2, runs as an SICF service): lets a language model read analysis authorizations, PFCG roles (menu, authorization values, profile status, users) and authorization-relevant InfoObjects, for example who has which analysis authorization and where it comes from. Tool descriptions in German. | [oliverluette/bw-auth-read-mcp](https://github.com/oliverluette/bw-auth-read-mcp) |
 | abap2sqlscript | Claude skill that migrates the ABAP logic of BW transformations (start, end, expert and field routines, lookups) to SQLScript (AMDP) for HANA execution, with approval steps, lookup analysis and a comparison of old and new results. Documentation in German. | [oliverluette/abap2sqlscript](https://github.com/oliverluette/abap2sqlscript) |
 
 ## Installation
